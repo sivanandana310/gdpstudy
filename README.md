@@ -41,7 +41,7 @@ india-economic-analysis/
 │   ├── GDP_per_capita_worldbank.csv
 │   ├── Life_expectancy_worldbank.csv
 │
-├── india_analysis.ipynb
+├── gdpstudy.ipynb
 └── README.md
 
 
